@@ -110,7 +110,7 @@ function Blacklib:Window()
     BlackImage.BackgroundTransparency = 1.000
     BlackImage.Position = UDim2.new(0, 3, 0, 3)
     BlackImage.Size = UDim2.new(0, 25, 0, 25)
-    BlackImage.Image = "rbxassetid://13717478897"
+    BlackImage.Image = "rbxassetid://92722314324124"
     BlackImage.ImageColor3 = Color3.fromRGB(255,255,255)
     
     BlackTitle.Name = "BlackTitle"
@@ -531,7 +531,7 @@ function Blacklib:Window()
         TabImage.BackgroundTransparency = 1.000
         TabImage.Position = UDim2.new(0, 3, 0, 4)
         TabImage.Size = UDim2.new(0, 20, 0, 20)
-        TabImage.Image = img or "rbxassetid://8666601749"
+        TabImage.Image = img or "rbxassetid://92722314324124"
         TabImage.ImageColor3 = Color3.fromRGB(200,200,200)
         
         TabTitle.Name = tabtitle or "TabTitle"
@@ -839,7 +839,7 @@ function Blacklib:Window()
                 ImageLabel.BorderSizePixel = 0
                 ImageLabel.Position = UDim2.new(0, 5, 0, 6)
                 ImageLabel.Size = UDim2.new(0, 18, 0, 18)
-                ImageLabel.Image = "rbxassetid://8825010231"
+                ImageLabel.Image = "rbxassetid://92722314324124"
                 ImageLabel.ImageColor3 = Color3.fromRGB(180,180,180)
                 
                 Space.Name = "Space"
@@ -873,7 +873,7 @@ function Blacklib:Window()
                 ImageButton.Position = UDim2.new(0, 352, 0, 4)
                 ImageButton.Size = UDim2.new(0, 23, 0, 23)
                 ImageButton.ZIndex = 2
-                ImageButton.Image = "rbxassetid://3926311105"
+                ImageButton.Image = "rbxassetid://92722314324124"
                 ImageButton.ImageColor3 = Color3.fromRGB(180,180,180)
                 ImageButton.ImageRectOffset = Vector2.new(940, 784)
                 ImageButton.ImageRectSize = Vector2.new(48, 48)
@@ -967,7 +967,7 @@ function Blacklib:Window()
                 ImageLabel.BorderSizePixel = 0
                 ImageLabel.Position = UDim2.new(0, 5, 0, 6)
                 ImageLabel.Size = UDim2.new(0, 18, 0, 18)
-                ImageLabel.Image = "rbxassetid://8825005073"
+                ImageLabel.Image = "rbxassetid://92722314324124"
                 ImageLabel.ImageColor3 = Color3.fromRGB(180,180,180)
                 
                 Space.Name = "Space"
@@ -1000,7 +1000,7 @@ function Blacklib:Window()
                 ImageButton.BackgroundTransparency = 1.000
                 ImageButton.Position = UDim2.new(0, 352, 0, 7)
                 ImageButton.Size = UDim2.new(0, 23, 0, 18)
-                ImageButton.Image = "rbxassetid://8530745436"
+                ImageButton.Image = "rbxassetid://92722314324124"
                 ImageButton.ImageColor3 = Color3.fromRGB(180,180,180)
                 ImageButton.Rotation = 180
                 
@@ -1280,7 +1280,7 @@ function Blacklib:Window()
                 ImageLabel.BorderSizePixel = 0
                 ImageLabel.Position = UDim2.new(0, 5, 0, 5)
                 ImageLabel.Size = UDim2.new(0, 18, 0, 18)
-                ImageLabel.Image = "rbxassetid://8825007757"
+                ImageLabel.Image = "rbxassetid://92722314324124"
                 ImageLabel.ImageColor3 = Color3.fromRGB(180,180,180)
                 
                 Space.Name = "Space"
@@ -1617,7 +1617,7 @@ function Blacklib:Window()
                 ImageLabel.BorderSizePixel = 0
                 ImageLabel.Position = UDim2.new(0, 5, 0, 12)
                 ImageLabel.Size = UDim2.new(0, 18, 0, 18)
-                ImageLabel.Image = "rbxassetid://8825051254"
+                ImageLabel.Image = "rbxassetid://92722314324124"
                 ImageLabel.ImageColor3 = Color3.fromRGB(180,180,180)
                 
                 Space.Name = "Space"
@@ -1747,7 +1747,7 @@ function Blacklib:Window()
                 ImageLabel.BorderSizePixel = 0
                 ImageLabel.Position = UDim2.new(0, 5, 0, 12)
                 ImageLabel.Size = UDim2.new(0, 18, 0, 18)
-                ImageLabel.Image = "rbxassetid://8930945601"
+                ImageLabel.Image = "rbxassetid://92722314324124"
                 ImageLabel.ImageColor3 = Color3.fromRGB(180,180,180)
                 
                 Space.Name = "Space"
